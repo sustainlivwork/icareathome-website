@@ -39,9 +39,10 @@ export default function ConsortiumPage() {
             <CoordinatorCard partner={coordinator} />
           </Reveal>
         )}
-        <Reveal as="ul" className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        {/* Flex instead of grid so an incomplete last row is centred (e.g. 7 partners → 4 + 3). */}
+        <Reveal as="ul" className="mt-6 flex flex-wrap justify-center gap-6">
           {others.map((partner) => (
-            <li key={partner.id} className="h-full">
+            <li key={partner.id} className="w-full sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-4.5rem)/4)]">
               <PartnerCard partner={partner} />
             </li>
           ))}

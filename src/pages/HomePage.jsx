@@ -118,7 +118,7 @@ function Consortium() {
             </ButtonLink>
           </div>
         </div>
-        <ul className="grid grid-cols-2 gap-3 self-center sm:grid-cols-3 sm:gap-4 lg:col-span-7">
+        <ul className="grid grid-cols-2 gap-3 self-center sm:grid-cols-4 sm:gap-4 lg:col-span-7">
           {partners.map((partner) => (
             <li
               key={partner.id}

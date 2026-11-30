@@ -8,7 +8,7 @@ The official website of **Care@Home – AI that Cares for Aging at Home**, a Eur
 
 Care@Home aims to develop an intelligent, contactless monitoring ecosystem that helps older adults live independently for longer while supporting caregivers, families, and healthcare professionals.
 
-The project brings together **9 partners from 7 European countries**, coordinated by Kaunas University of Technology.
+The project brings together **8 partners from 6 European countries**, coordinated by Kaunas University of Technology.
 
 ## Website
 
